@@ -215,7 +215,7 @@ These boundaries make the repository a useful foundation for incrementally evolv
 
 ---
 
-### Contact @ Maintainer
+### Contact & Maintainer
 
 - **Name:** Md Abu Kayser
 - **Project:** _bare-metal-nodejs-server_
