@@ -211,6 +211,37 @@ sendResponse.ts        |
 | `src/utility`    | Provides body parsing and response helpers                |
 | `src/database`   | Stores the local product collection                       |
 
+
+```text
+HTTP request
+    |
+    v
+src/server.ts
+    |
+    v
+src/routes/product.route.ts
+    |
+    v
+src/controller/product.controller.ts
+    |
+    |---------------------------|
+    |                           |
+    v                           v
+src/utility/              src/services/
+    |                           |
+    |                           v
+    |                product.service.ts
+    |                           |
+    |                           v
+    |                src/database/
+    |                database.json
+    |
+    v
+parseBody.ts
+sendResponse.ts
+
+```
+
 ## Persistence Notes
 
 Products are stored in [`src/database/database.json`](src/database/database.json). This makes the project convenient for learning, demos, and small prototypes, while keeping the data visible and inspectable.
