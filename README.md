@@ -131,6 +131,36 @@ Successful reads use the following response shape:
 }
 ```
 
+
+### Update a product
+
+```bash
+curl -X PUT http://localhost:5000/products/2 \
+  -H "Content-Type: application/json" \
+  -d '{"name":"Premium T-shirt","color":"Navy"}'
+
+
+{
+  "message": "Products updated successfully!",
+  "data": {
+    "id": 2,
+    "name": "Premium T-shirt",
+    "color": "Navy"
+  }
+}
+
+```bash
+
+### Delete a product
+
+```bash
+curl -X DELETE http://localhost:5000/products/2
+{
+  "message": "Products deleted successfully!"
+}
+
+```bash
+
 ### Update a product
 
 ```bash
