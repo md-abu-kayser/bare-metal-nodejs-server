@@ -242,7 +242,7 @@ sendResponse.ts
 
 ```
 
-## Persistence Notes
+### Persistence Notes
 
 Products are stored in [`src/database/database.json`](src/database/database.json). This makes the project convenient for learning, demos, and small prototypes, while keeping the data visible and inspectable.
 
@@ -262,7 +262,7 @@ This project favors explicitness over framework convenience. That makes the requ
 
 These boundaries make the repository a useful foundation for incrementally evolving a bare-metal HTTP service into a production-grade API.
 
-## Available Commands
+### Available Commands
 
 | Command            | Purpose                                           |
 | ------------------ | ------------------------------------------------- |
@@ -286,5 +286,3 @@ These boundaries make the repository a useful foundation for incrementally evolv
 ### Author
 
 Built by [Md Abu Kayser](https://github.com/md-abu-kayser).
-
----
